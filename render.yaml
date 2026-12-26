@@ -14,4 +14,4 @@ services:
       - key: OPERATOR_KEY
         generateValue: true
       - key: PROXY_HOPS
-        value: "1" # The server's log says if this should be higher.
+        value: "3" # What Render uses. The server's log says if this should be higher.
