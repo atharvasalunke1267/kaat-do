@@ -1,5 +1,7 @@
 # काट दो Kaat Do: AI that must earn the right to act alone
 
+**Live site:** https://kaat-do.onrender.com (free hosting: the first visit can take a minute). See the [drill factory](https://kaat-do.onrender.com/factory) and the [refund desk](https://kaat-do.onrender.com/refunds).
+
 **A team of AI agents that builds practice scam calls, and has to keep passing hidden tests before it may publish one without a person.**
 
 Companies want AI to do whole jobs. But an AI makes mistakes, and it is hard to know how often. So either a person checks everything, and the work is only as fast as that person, or nobody does, and mistakes get out.
