@@ -1,0 +1,25 @@
+{
+  "name": "kaat-do",
+  "version": "1.0.0",
+  "description": "Practice calls that teach you to hang up on scammers, and the agents that keep building new ones.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "chaos": "node --disable-warning=ExperimentalWarning scripts/chaos.js",
+    "licence": "node --disable-warning=ExperimentalWarning scripts/licence-sim.js",
+    "load": "node --disable-warning=ExperimentalWarning scripts/load.js",
+    "snapshot": "node --disable-warning=ExperimentalWarning scripts/snapshot.js",
+    "simulate": "node scripts/simulate.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "zod": "^4.6.7"
+  }
+}

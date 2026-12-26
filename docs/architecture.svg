@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">How Kaat Do is put together</title>
+<desc id="d">Ten stations turn news of scams into tested practice calls. AI stations write and judge. Code stations check and decide. Published drills go to the practice app, whose results tell the planner what to build next. Everything is saved in SQLite.</desc>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#17120a"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c4141f"/></marker></defs>
+<rect width="1000" height="640" fill="#fff"/>
+<text x="16" y="34" font-size="19" font-weight="700" fill="#17120a" text-anchor="start">The drill factory</text>
+<rect x="16" y="64" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="28" y="86" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="28" y="110" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Scout</text>
+<text x="28" y="134" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Looks online for</text>
+<text x="28" y="153" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">newly reported scams</text>
+<rect x="215" y="64" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="227" y="86" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="227" y="110" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Analyst</text>
+<text x="227" y="134" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Sorts them into</text>
+<text x="227" y="153" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">separate scams</text>
+<rect x="414" y="64" width="172" height="104" rx="5" fill="#17120a" stroke="#17120a" stroke-width="2"/>
+<text x="426" y="86" font-size="13" font-weight="400" fill="#fff" text-anchor="start">Code</text>
+<text x="426" y="110" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Planner</text>
+<text x="426" y="134" font-size="15" font-weight="400" fill="#fff" text-anchor="start">Checks the sources,</text>
+<text x="426" y="153" font-size="15" font-weight="400" fill="#fff" text-anchor="start">picks what to build</text>
+<rect x="613" y="64" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="625" y="86" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="625" y="110" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Writer</text>
+<text x="625" y="134" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Writes the drill</text>
+<text x="625" y="153" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">in English</text>
+<rect x="812" y="64" width="172" height="104" rx="5" fill="#17120a" stroke="#17120a" stroke-width="2"/>
+<text x="824" y="86" font-size="13" font-weight="400" fill="#fff" text-anchor="start">Code</text>
+<text x="824" y="110" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Checker</text>
+<text x="824" y="134" font-size="15" font-weight="400" fill="#fff" text-anchor="start">Holds every line to</text>
+<text x="824" y="153" font-size="15" font-weight="400" fill="#fff" text-anchor="start">the written rules</text>
+<rect x="16" y="252" width="172" height="104" rx="5" fill="#17120a" stroke="#17120a" stroke-width="2"/>
+<text x="28" y="274" font-size="13" font-weight="400" fill="#fff" text-anchor="start">Code</text>
+<text x="28" y="298" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Gate</text>
+<text x="28" y="322" font-size="15" font-weight="400" fill="#fff" text-anchor="start">Publishes it, or holds</text>
+<text x="28" y="341" font-size="15" font-weight="400" fill="#fff" text-anchor="start">it for a person</text>
+<rect x="215" y="252" width="172" height="104" rx="5" fill="#17120a" stroke="#17120a" stroke-width="2"/>
+<text x="227" y="274" font-size="13" font-weight="400" fill="#fff" text-anchor="start">Code</text>
+<text x="227" y="298" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Examiner</text>
+<text x="227" y="322" font-size="15" font-weight="400" fill="#fff" text-anchor="start">Plants flaws to test</text>
+<text x="227" y="341" font-size="15" font-weight="400" fill="#fff" text-anchor="start">the reviewer</text>
+<rect x="414" y="252" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="426" y="274" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="426" y="298" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Reviewer</text>
+<text x="426" y="322" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Judges the</text>
+<text x="426" y="341" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">finished drill</text>
+<rect x="613" y="252" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="625" y="274" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="625" y="298" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Rehearsal</text>
+<text x="625" y="322" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">7 test calls, some</text>
+<text x="625" y="341" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">trying to break it</text>
+<rect x="812" y="252" width="172" height="104" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="824" y="274" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="824" y="298" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Localiser</text>
+<text x="824" y="322" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Adapts it into</text>
+<text x="824" y="341" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Hinglish and Hindi</text>
+<path d="M191 116.0 L212 116.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M390 116.0 L411 116.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M589 116.0 L610 116.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M788 116.0 L809 116.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M809 304.0 L788 304.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M610 304.0 L589 304.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M411 304.0 L390 304.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M212 304.0 L191 304.0" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M898.0 171 L898.0 249" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M699.0 249 L699.0 171" stroke="#c4141f" stroke-width="2.5" fill="none" marker-end="url(#r)"/>
+<text x="689.0" y="215.0" font-size="15" font-weight="600" fill="#c4141f" text-anchor="end">Problems go back, up to 3 drafts</text>
+<path d="M16 412 H984" stroke="#dcd8ce" stroke-width="1.5"/>
+<path d="M102.0 359 L102.0 449" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="114.0" y="396" font-size="15" font-weight="600" fill="#17120a" text-anchor="start">Published drills</text>
+<rect x="16" y="452" width="371" height="144" rx="5" fill="#17120a" stroke="#17120a" stroke-width="2"/>
+<text x="28" y="474" font-size="13" font-weight="400" fill="#fff" text-anchor="start">Code</text>
+<text x="28" y="498" font-size="20" font-weight="700" fill="#fff" text-anchor="start">Practice app</text>
+<text x="28" y="522" font-size="15" font-weight="400" fill="#fff" text-anchor="start">The phone call, in the browser. Learns which</text>
+<text x="28" y="541" font-size="15" font-weight="400" fill="#fff" text-anchor="start">pressure works on you, hides private details,</text>
+<text x="28" y="560" font-size="15" font-weight="400" fill="#fff" text-anchor="start">and shows how you were held on the line.</text>
+<rect x="469" y="452" width="172" height="144" rx="5" fill="#ffc90e" stroke="#17120a" stroke-width="2"/>
+<text x="481" y="474" font-size="13" font-weight="400" fill="#17120a" text-anchor="start">AI</text>
+<text x="481" y="498" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">Live caller</text>
+<text x="481" y="522" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Judges your reply and</text>
+<text x="481" y="541" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">speaks the next line</text>
+<text x="481" y="560" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">in one AI call</text>
+<path d="M390 506 L466 506" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M466 544 L390 544" stroke="#17120a" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="428" y="496" font-size="15" font-weight="400" fill="#17120a" text-anchor="middle">reply</text>
+<text x="428" y="564" font-size="15" font-weight="400" fill="#17120a" text-anchor="middle">line</text>
+<rect x="668" y="452" width="316" height="144" rx="5" fill="#fff" stroke="#17120a" stroke-width="2"/>
+<text x="682" y="482" font-size="20" font-weight="700" fill="#17120a" text-anchor="start">SQLite remembers</text>
+<text x="682" y="506" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Finished steps, never paid for twice</text>
+<text x="682" y="525" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Every AI call, cost and decision</text>
+<text x="682" y="544" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Lessons, which the writer reads</text>
+<text x="682" y="563" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Tests of the reviewer</text>
+<text x="682" y="582" font-size="15" font-weight="400" fill="#17120a" text-anchor="start">Players’ results, for the planner</text>
+<text x="16" y="626" font-size="15" font-weight="400" fill="#625c50" text-anchor="start">AI writes and judges.  Code checks, spends and decides.</text>
+</svg>

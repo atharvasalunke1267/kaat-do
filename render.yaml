@@ -1,0 +1,17 @@
+# Lets Render set up the whole service from this file. See "Put it online" in
+# the README. No AI key is needed here. To add one, use the Environment page on
+# Render, and never write it in this file.
+services:
+  - type: web
+    name: kaat-do
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: OPERATOR_KEY
+        generateValue: true
+      - key: PROXY_HOPS
+        value: "1" # The server's log says if this should be higher.
