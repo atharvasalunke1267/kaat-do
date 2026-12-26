@@ -3,8 +3,9 @@
 import { Call } from '../call.js';
 import { h, icon } from '../dom.js';
 import { LABELS } from '../engine/redact.js';
+import { quickReplies } from '../engine/replies.js';
 import { formatDuration } from '../engine/report.js';
-import { fill, T } from '../i18n.js';
+import { fill } from '../i18n.js';
 import { store } from '../store.js';
 import { app, go, heading, LANG_TAG, onLeave, show, t, ui } from '../ui.js';
 import * as voice from '../voice.js';
@@ -41,9 +42,7 @@ function takeCall(drill) {
   const waiting = h('p', { class: 'waiting', hidden: true }, t().callerTalking);
 
   const drawChips = () => {
-    const { chips: replies, chipPay } = T[lang];
-    const list = call.state.stage === 'demand' ? [...replies.slice(1), chipPay] : replies;
-    chips.replaceChildren(...list.map((text) => h('button', { type: 'button', disabled: busy, onclick: () => say(text) }, text)));
+    chips.replaceChildren(...quickReplies({ lang, ...call.state }).map(({ text }) => h('button', { type: 'button', disabled: busy, onclick: () => say(text) }, text)));
   };
   const setBusy = (value) => {
     busy = value;

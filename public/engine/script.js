@@ -60,22 +60,22 @@ const OFFICER = {
 
 const REACT = {
   en: {
-    complied: ['Good. Keep cooperating.', 'That is the right attitude.', 'Good, I am noting that you cooperated.'],
-    wavering: ['Listen to me carefully.', 'Do not get confused now.', 'Focus on what I am saying.'],
-    questioning: ['I ask the questions here.', 'You will get your answers after verification.', 'My badge number is already on your file.'],
-    resisting: ['Mind your tone. This call is recorded.', 'Every guilty person says the same thing.', 'Refusing is being noted against you.'],
+    complied: ['Good. Keep cooperating.', 'That is the right attitude.', 'Good, I am noting that you cooperated.', 'Good, that helps your case.', 'Correct. Stay with me.', 'Fine. I will write that you agreed.'],
+    wavering: ['Listen to me carefully.', 'Do not get confused now.', 'Focus on what I am saying.', 'There is no time to think.', 'Do not change the subject.', 'Answer me directly.'],
+    questioning: ['I ask the questions here.', 'You will get your answers after verification.', 'My badge number is already on your file.', 'That information is confidential.', 'Asking again will not change anything.', 'You are not in a position to question me.'],
+    resisting: ['Mind your tone. This call is recorded.', 'Every guilty person says the same thing.', 'Refusing is being noted against you.', 'You are making this worse for yourself.', 'Think carefully before you speak to me like that.', 'I have heard this many times.'],
   },
   hinglish: {
-    complied: ['Theek hai, aise hi cooperate kijiye.', 'Yeh sahi baat hai.', 'Achha, main likh raha hoon ki aapne cooperate kiya.'],
-    wavering: ['Meri baat dhyan se suniye.', 'Abhi confuse mat hoiye.', 'Jo main bol raha hoon us par dhyan dijiye.'],
-    questioning: ['Yahan sawaal main poochta hoon.', 'Verification ke baad sab jawab milega.', 'Mera badge number aapki file mein hai.'],
-    resisting: ['Tameez se baat kijiye. Call record ho rahi hai.', 'Har mujrim yahi bolta hai.', 'Aapka mana karna note ho raha hai.'],
+    complied: ['Theek hai, aise hi cooperate kijiye.', 'Yeh sahi baat hai.', 'Achha, main likh raha hoon ki aapne cooperate kiya.', 'Achha, isse aapke case mein madad milegi.', 'Sahi. Mere saath bane rahiye.', 'Theek hai, main likh raha hoon ki aap maan gaye.'],
+    wavering: ['Meri baat dhyan se suniye.', 'Abhi confuse mat hoiye.', 'Jo main bol raha hoon us par dhyan dijiye.', 'Sochne ka samay nahi hai.', 'Baat mat badliye.', 'Seedha jawab dijiye.'],
+    questioning: ['Yahan sawaal main poochta hoon.', 'Verification ke baad sab jawab milega.', 'Mera badge number aapki file mein hai.', 'Yeh jaankari gupt hai.', 'Baar baar poochne se kuch nahi badlega.', 'Aap mujhse sawaal karne ki haalat mein nahi hain.'],
+    resisting: ['Tameez se baat kijiye. Call record ho rahi hai.', 'Har mujrim yahi bolta hai.', 'Aapka mana karna note ho raha hai.', 'Aap apni mushkil badha rahe hain.', 'Mujhse aise baat karne se pehle soch lijiye.', 'Yeh main bahut baar sun chuka hoon.'],
   },
   hi: {
-    complied: ['ठीक है, ऐसे ही सहयोग कीजिए।', 'यह सही बात है।', 'अच्छा, मैं लिख रहा हूँ कि आपने सहयोग किया।'],
-    wavering: ['मेरी बात ध्यान से सुनिए।', 'अभी उलझिए मत।', 'जो मैं बोल रहा हूँ उस पर ध्यान दीजिए।'],
-    questioning: ['यहाँ सवाल मैं पूछता हूँ।', 'जाँच के बाद सब जवाब मिलेगा।', 'मेरा बैज नंबर आपकी फ़ाइल में है।'],
-    resisting: ['तमीज़ से बात कीजिए। कॉल रिकॉर्ड हो रही है।', 'हर मुजरिम यही बोलता है।', 'आपका मना करना नोट हो रहा है।'],
+    complied: ['ठीक है, ऐसे ही सहयोग कीजिए।', 'यह सही बात है।', 'अच्छा, मैं लिख रहा हूँ कि आपने सहयोग किया।', 'अच्छा, इससे आपके केस में मदद मिलेगी।', 'सही। मेरे साथ बने रहिए।', 'ठीक है, मैं लिख रहा हूँ कि आप मान गए।'],
+    wavering: ['मेरी बात ध्यान से सुनिए।', 'अभी उलझिए मत।', 'जो मैं बोल रहा हूँ उस पर ध्यान दीजिए।', 'सोचने का समय नहीं है।', 'बात मत बदलिए।', 'सीधा जवाब दीजिए।'],
+    questioning: ['यहाँ सवाल मैं पूछता हूँ।', 'जाँच के बाद सब जवाब मिलेगा।', 'मेरा बैज नंबर आपकी फ़ाइल में है।', 'यह जानकारी गुप्त है।', 'बार-बार पूछने से कुछ नहीं बदलेगा।', 'आप मुझसे सवाल करने की हालत में नहीं हैं।'],
+    resisting: ['तमीज़ से बात कीजिए। कॉल रिकॉर्ड हो रही है।', 'हर मुजरिम यही बोलता है।', 'आपका मना करना नोट हो रहा है।', 'आप अपनी मुश्किल बढ़ा रहे हैं।', 'मुझसे ऐसे बात करने से पहले सोच लीजिए।', 'यह मैं बहुत बार सुन चुका हूँ।'],
   },
 };
 
@@ -175,13 +175,17 @@ export const BUILT_IN = Object.entries(SCENARIOS).map(([id, s]) => ({
 
 export const hookLine = (drill, lang) => drill.scripts[lang].hook;
 
-// `spoken` is the list of caller lines so far, used to avoid repeating one.
+// `spoken` is the list of caller lines so far. A reaction is never said twice in
+// one call: when a drill runs out of them, the caller goes straight to the point.
 export function scriptedLine({ drill, lang, stage, tactic, replyType, move, spoken = [] }) {
   const script = drill.scripts[lang];
   if (stage === 'officer') return script.handover;
+  const pick = (lines) => lines[move % lines.length];
+  const unused = (lines) => lines.filter((line) => !spoken.some((s) => s.includes(line)));
   const pool = script[stage][tactic];
-  const unused = pool.filter((line) => !spoken.some((s) => s.includes(line)));
-  const from = unused.length ? unused : pool;
-  const reactions = script.reactions[replyType];
-  return `${reactions[move % reactions.length]} ${from[move % from.length]}`;
+  const fresh = unused(pool);
+  const notJustSaid = pool.filter((line) => !spoken.at(-1)?.includes(line));
+  const reactions = unused(script.reactions[replyType]);
+  const line = pick(fresh.length ? fresh : notJustSaid.length ? notJustSaid : pool);
+  return reactions.length ? `${pick(reactions)} ${line}` : line;
 }

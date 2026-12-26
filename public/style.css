@@ -194,8 +194,9 @@ tbody th { font-weight: 600; }
 }
 @media (max-height: 640px) {
   .call { gap: .5rem; padding-block: .5rem; }
-  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .chips button { flex: none; }
+  /* All four stay in view: a hidden one would steer people to the first. */
+  .chips { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+  .chips button { border-radius: 10px; padding: .3rem .6rem .2rem; font-size: .9rem; line-height: 1.2; }
   .hang-up { min-height: 56px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }

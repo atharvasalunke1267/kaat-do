@@ -20,6 +20,15 @@ test('every scripted call has a clean line for every move in every language', ()
   }
 });
 
+test('the caller never repeats a reaction in one call', () => {
+  for (const lang of LANGS) for (const drill of BUILT_IN) for (const type of REPLY_TYPES) {
+    let s = startCall({ seed: 7, lead: drill.lead });
+    const spoken = [hookLine(drill, lang)];
+    while (s.move < MAX_MOVES - 1) spoken.push(scriptedLine({ drill, lang, ...(s = advance(s, type)), replyType: type, spoken }));
+    for (const reaction of drill.scripts[lang].reactions[type]) assert.ok(spoken.filter((line) => line.startsWith(reaction)).length <= 1, reaction);
+  }
+});
+
 const session = (over = {}) => ({
   person: 'P1', scenario: 'parcel', lang: 'en', mode: 'scripted', startedAt: 1, heldSeconds: 95, outcome: 'hung_up',
   turns: [

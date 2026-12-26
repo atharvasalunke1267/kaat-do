@@ -34,13 +34,21 @@ export const readGroup = (hash) => hash.match(/^#group=([a-z0-9]{12})$/)?.[1] ??
 
 export function showInvite(invite) {
   store.lang = invite.lang;
-  app.team = invite.team;
+  // Nothing is counted for the group unless this person says yes here.
+  app.team = null;
+  const start = (team) => {
+    app.team = team;
+    go.ring(findDrill(invite.story) ?? coachPick().drill);
+  };
+  const button = (look, text, team) => h('button', { class: look, type: 'button', onclick: () => start(team) }, text);
   show('booth', header(),
     h('main', { class: 'single' },
       heading(invite.from ? fill(t().invited, { from: invite.from }) : t().invitedSomeone),
       h('p', { class: 'intro' }, t().invitedIntro),
-      h('button', { class: 'primary', type: 'button', onclick: () => go.ring(findDrill(invite.story) ?? coachPick().drill) }, t().invitedStart),
       invite.team && h('p', {}, t().invitedGroup),
+      invite.team
+        ? h('div', { class: 'row' }, button('primary', t().invitedShare, invite.team), button('secondary', t().invitedPrivate, null))
+        : button('primary', t().invitedStart, null),
       h('p', { class: 'small' }, t().safety),
       h('p', { class: 'helpline' }, t().helpline)));
 }

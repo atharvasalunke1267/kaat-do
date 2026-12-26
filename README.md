@@ -232,7 +232,7 @@ After the first visit, look at the log. If the server says that `PROXY_HOPS` is 
 
 - **No accounts and no cookies.** Your calls stay in your own browser.
 - **Private details are hidden twice**, in the browser and again on the server, before anything reaches the AI.
-- **Sharing is a choice.** You can tick a box to share a result. A group’s link shares your first one, and says so before you start. The server stores the drill, how the call ended, how long it took and what worked on you. It gets no name and no words from the call.
+- **Sharing is a choice.** You can tick a box to share a result. A group’s link asks before the call whether your result may be counted, and works the same if you say no. The server stores the drill, how the call ended, how long it took and what worked on you. It gets no name and no words from the call.
 - **The caller never uses a real name.** Lines are checked for real organisations, links, payment IDs and phone numbers before they are spoken.
 - **It stops when someone is not all right.** If they say that they can’t breathe, or ask to stop practising, code ends the call at once without asking the AI. The AI caller watches for other signs, and no drill goes out unless it stops for someone in distress in rehearsal, in English and in Hindi.
 - **The browser sends IDs, never prompts**, so the server cannot be used as free AI.

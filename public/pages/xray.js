@@ -130,11 +130,14 @@ function sharing(session, report) {
       note.textContent = t().anonFailed;
     }
   };
-  // Someone using a group's link was told about this before the call. Only their
+  // Set only if this person chose to be counted, before the call. Only their
   // first result counts, so a group of five results is five people.
   const team = app.team && !store.wasSent(app.team) ? app.team : null;
-  if (team) send(team, t().groupAdded);
-  else if (store.share) send(null, t().anonSent);
+  if (team) {
+    send(team, t().groupAdded);
+    return h('section', {}, h('h2', {}, t().groupSentTitle), note);
+  }
+  if (store.share) send(null, t().anonSent);
   return h('section', {},
     h('h2', {}, t().anonTitle),
     h('label', { class: 'check' },

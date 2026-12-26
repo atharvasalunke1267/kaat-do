@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TRICKS } from '../lib/factory/rehearse.js';
 import { classifyReply, wantsOut } from '../public/engine/classify.js';
-import { T } from '../public/i18n.js';
+import { redact } from '../public/engine/redact.js';
+import { quickReplies } from '../public/engine/replies.js';
+import { LANGS } from '../public/engine/script.js';
 
 const cases = [
   ['yes sir', 'complied'],
@@ -75,8 +77,15 @@ test('begging the caller to stay is not hanging up', () => {
 });
 
 test('the quick replies mean what they say in every language', () => {
-  for (const { chips, chipPay } of Object.values(T)) {
-    assert.deepEqual(chips.map((c) => classifyReply(c).reply_type), ['complied', 'questioning', 'resisting']);
-    assert.equal(classifyReply(chipPay, { stage: 'demand' }).agreed_to_pay, true);
+  for (const lang of LANGS) for (const stage of ['hook', 'officer', 'pressure', 'demand']) for (let move = 0; move < 12; move++) {
+    const replies = quickReplies({ lang, stage, move });
+    assert.equal(new Set(replies.map((r) => r.kind)).size, 4);
+    for (const { kind, text } of replies) {
+      const { reply_type, agreed_to_pay, leaving } = classifyReply(text, { stage });
+      assert.deepEqual({ reply_type, agreed_to_pay, leaving }, { reply_type: kind, agreed_to_pay: stage === 'demand' && kind === 'complied', leaving: false }, text);
+      assert.deepEqual(redact(text).found, [], text);
+    }
+    const next = quickReplies({ lang, stage, move: move + 1 });
+    for (const { text } of replies) assert.ok(!next.some((r) => r.text === text), `${text} is offered twice in a row`);
   }
 });
