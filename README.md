@@ -158,6 +158,20 @@ This is the licence doing its job. In one run the reviewer caught a real regulat
 
 The runs also changed the code. We stopped a third run because it chose two scams about sexual blackmail, which do not suit a family app, and code now drops those. The app now also waits longer when Gemini is only busy. These are small numbers from two days and one model. We also started the exam on Gemini 3.8 Flash. It caught 3 of 3 planted flaws before Google’s free daily limit stopped it, which is too few to say anything.
 
+### With real people
+
+On 27 December 2026, five people each took one practice call through a group link on the live site, and agreed to be counted. The call was “The Digital Warrant”, a drill that the factory built from news and a person approved. All of them were told that it was only practice.
+
+| | Result |
+|---|---|
+| People who finished | 5 |
+| Hung up | 3 |
+| Agreed to pay | **2** |
+| Typical time on the line (median) | 36 seconds |
+| What held them most | Isolation, such as “do not tell anyone”: 3 of 5. Shame: 1 of 5 |
+
+So two of the five agreed to pay a caller they knew was pretending. This is a first look and not a study. The group is tiny, we chose the people ourselves, and we did not record who had already tried an earlier version. It does not show that practice helps.
+
 ### With canned answers
 
 None of the tables below used a real model. They test the machinery and the rules. You can repeat each one with the command shown, and your numbers will differ a little.
@@ -245,7 +259,7 @@ After the first visit, look at the log. If the server says that `PROXY_HOPS` is 
 - **Exam papers have no rehearsals attached**, so a clever reviewer could tell the exam from real work. The two surprise tests beside every real review do have them.
 - **It is one server with one database file.** That is enough for thousands of people. Several servers would need a shared database and a job queue, which we have not built.
 - **Speaking your replies uses your browser’s own service.** In Chrome, that sends the sound to Google. Typing does not.
-- **We have not tested it on real people.** In a trial with 480 people, AI-made training against phishing emails helped them learn ([arXiv 2512.01893](https://arxiv.org/abs/2512.01893)). We cannot claim that for phone calls yet.
+- **Only five people have tried it in a counted test**, once each, so we do not know if practice helps. In a trial with 480 people, AI-made training against phishing emails helped them learn ([arXiv 2512.01893](https://arxiv.org/abs/2512.01893)). We cannot claim that for phone calls yet.
 
 ## Who it is for
 
