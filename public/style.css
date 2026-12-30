@@ -72,10 +72,10 @@ a.link { display: inline-flex; align-items: center; }
 .film .check input { accent-color: var(--yellow); }
 .panel > .primary { min-height: 64px; font-size: 1.35rem; }
 .mode { font-weight: 650; }
-.proof { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 2rem; background: var(--ink); color: var(--chalk); padding: .4rem 1.25rem .3rem; }
-.proof > p:first-child { flex: 1 1 28rem; padding: .3rem 0; line-height: 1.4; }
-.proof strong, .proof .link { color: var(--yellow); }
-.proof-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.judges { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 2rem; background: var(--ink); color: var(--chalk); padding: .4rem 1.25rem .3rem; }
+.judges > p:first-child { flex: 1 1 28rem; padding: .3rem 0; line-height: 1.4; }
+.judges strong, .judges .link { color: var(--yellow); }
+.judges-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .helpline { grid-column: 1 / -1; border-top: 2px solid var(--ink); padding-top: 1rem; font-weight: 600; }
 .single { width: 100%; max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 3rem; display: grid; gap: 1.5rem; align-content: start; }
 .single h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 800; font-stretch: 85%; }
