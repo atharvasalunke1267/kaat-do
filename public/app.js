@@ -18,6 +18,12 @@ function showHome() {
   const mode = app.standIn ? t().standIn : app.ai ? t().aiOn : t().aiOff;
   show('booth', header(),
     h('main', { class: 'home' },
+      // The claim is about our tests with a real model, so demo mode leaves it out.
+      app.standIn ? null : h('aside', { class: 'proof' },
+        h('p', {}, h('strong', {}, t().proofFor), ' ', t().proof),
+        h('p', { class: 'proof-links' },
+          h('a', { class: 'link', href: '/refunds' }, t().proofYes),
+          h('a', { class: 'link', href: '/factory' }, t().proofNo))),
       h('section', { class: 'pitch' },
         heading([h('span', { class: 'sign', lang: 'hi' }, 'काट दो'), h('span', { class: 'sign-sub' }, ui() === 'hi' ? 'Cut the call.' : t().tagline)]),
         h('p', { class: 'intro' }, t().intro)),
